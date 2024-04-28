@@ -8,4 +8,14 @@ The 65C02 is an upgraded version of the 6502, which includes some new opcodes. T
 
 The 65C816 is an upgrade from the 6502 and 65C02, which includes 16-bit registers, new instructions, and new address modes for existing instructions.
 
-## 
+## VERA video
+
+## SMC
+
+## Memory
+
+## I/O
+
+## FM Synth
+
+## VERA PSG
