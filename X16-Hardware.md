@@ -1,3 +1,5 @@
+[Wiki Home]
+
 # Hardware
 
 ## CPU
@@ -20,4 +22,6 @@ The 65C816 is an upgrade from the 6502 and 65C02, which includes 16-bit register
 
 ## VERA PSG
 
-[Wiki Home](https://github.com/X16Community/faq/wiki)
+[Wiki Home]
+
+[Wiki Home]:https://github.com/X16Community/faq/wiki
