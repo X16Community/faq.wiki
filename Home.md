@@ -5,7 +5,7 @@ This is the _official_ information site for the Commander X16.
 ## Sections
 
 * [Hardware](X16-Hardware)
-  * CPU
+  * 65C02 CPU
   * VERA video
   * SMC
   * Memory
