@@ -4,7 +4,7 @@ This is the _official_ information site for the Commander X16.
 
 ## Sections
 
-* Hardware
+* [Hardware](X16-Hardware)
   * CPU
   * VERA video
   * SMC
